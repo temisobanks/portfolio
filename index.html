@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobunkola Oluwatemilorun | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-dim);
+            letter-spacing: 1px;
+        }
+
+        /* Profile Card */
+        .profile-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            margin-bottom: 40px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Grid Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            font-size: 1.4rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 10px;
+        }
+
+        /* Tags/Skills */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .badge {
+            background: #334155;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+        }
+
+        /* Experience List */
+        .exp-item {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            border-left: 2px solid var(--accent-color);
+        }
+
+        .footer-links {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .footer-links a {
+            color: var(--text-main);
+            margin: 0 15px;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Sobunkola Oluwatemilorun</h1>
+            <p class="subtitle">Computer Science Student @ Bowen University (BU23CSC1025)</p>
+        </header>
+
+        <section class="profile-card">
+            <h2><i class="fa-solid fa-user-astronaut"></i> About Me</h2>
+            <p>I am a <strong>Product Designer</strong> and <strong>Data Analyst</strong> with a vision for the future of technology. Currently pursuing my degree, I am passionate about pivoting into <strong>Computer Forensics</strong> and <strong>Prompt Engineering</strong> to bridge the gap between human intent and machine execution.</p>
+        </section>
+
+        <div class="grid">
+            <section class="profile-card">
+                <h2><i class="fa-solid fa-code"></i> Hard Skills</h2>
+                <div class="skills-container">
+                    <span class="badge">Python</span>
+                    <span class="badge">HTML5</span>
+                    <span class="badge">CSS3</span>
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">Bootstrap</span>
+                    <span class="badge">Figma</span>
+                </div>
+            </section>
+
+            <section class="profile-card">
+                <h2><i class="fa-solid fa-briefcase"></i> Experience</h2>
+                <div class="exp-item">
+                    <strong>Sustainability Expert</strong>
+                    <p style="font-size: 0.9rem; margin: 0;">Lean Six Sigma & Lean Waste Management (SDG Strategies).</p>
+                </div>
+                <div class="exp-item">
+                    <strong>Tech & Finance Volunteer</strong>
+                    <p style="font-size: 0.9rem; margin: 0;">Active contributor in Tech, Finance, and Law sectors.</p>
+                </div>
+            </section>
+        </div>
+
+        <div class="footer-links">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:your-email@example.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </div>
+
+</body>
+</html>
